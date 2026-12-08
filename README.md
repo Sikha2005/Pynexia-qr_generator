@@ -1,0 +1,1 @@
+# Pynexia-qr_generator
